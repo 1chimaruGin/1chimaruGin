@@ -7,7 +7,7 @@ I'm **Kyi Thar Hein** (キィターヘイン) — an AI engineer with **6+ years
 - ⚙️ **Web3 / MEV** — Rust mempool listeners & automated trading bots across Ethereum, BNB Chain, Solana and Hyperliquid
 - 🛡️ **Smart-contract Security** — auditing & bug bounty hunting (DeFi: lending, AMMs, staking, oracles, bridges)
 - 💼 **Open to** — AI freelance, security bug bounties, and web3 development
-- ⚡ Fun fact: Anime and coding
+- ⚡ Fun fact: Love Anime and coding
 
 ---
 
