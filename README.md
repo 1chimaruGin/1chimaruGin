@@ -54,6 +54,10 @@ I'm **Kyi Thar Hein** (キィターヘイン) — an AI engineer with **6+ years
 
 ### 🚀 Featured Work
 
+
+**LuminaVideo**
+- [LuminaVideo](https://github.com/1chimaruGin/LuminaVideo) - AI assisted Video Content Creation tool 
+
 **Web3 / MEV & Security**
 - [eth-mempool](https://github.com/1chimaruGin/eth-mempool) · [bsc-mempool](https://github.com/1chimaruGin/bsc-mempool) · [orca-mempool](https://github.com/1chimaruGin/orca-mempool) — real-time **mempool listeners & trading-bot infrastructure** (Rust) across Ethereum, BNB Chain, Solana/Orca and Hyperliquid
 - [daily-web3-threat-briefing](https://github.com/1chimaruGin/daily-web3-threat-briefing) — automated **daily security threat-intelligence** feed (live exploits, techniques & CVEs)
