@@ -35,10 +35,10 @@ Feeding the model CAN data from a different scene gives almost no gain, so the i
 
 ### [Lumina AI News](https://github.com/1chimaruGin/Lumina-AI-News) · [live site](https://1chimarugin.github.io/Lumina-AI-News/)
 
-An AI news site that updates itself every few hours. It collects new models and papers, and Claude sorts and summarizes them. For each open model, it reads the architecture and estimates whether the model fits on your GPU or Mac.
+An AI news site that updates itself every three hours. It collects new models, papers and news, and Claude writes a short story for each one, daily and weekly briefings with small charts, and a Burmese version. For each open model, it reads the architecture and estimates whether the model fits on your GPU or Mac.
 
 <a href="https://1chimarugin.github.io/Lumina-AI-News/">
-  <img src="https://raw.githubusercontent.com/1chimaruGin/Lumina-AI-News/main/docs/assets/runs-locally.png" width="640" alt="The Runs locally page: memory needed by each open model at 4-bit, 8-bit and 16-bit, and which GPUs and Macs can run it">
+  <img src="https://raw.githubusercontent.com/1chimaruGin/Lumina-AI-News/main/docs/assets/front-page.png" width="640" alt="The Lumina AI News front page: a lead story, top stories, a hot-news ticker and weekly counts">
 </a>
 
 `Python` `Claude API` `Hugging Face Hub` `GitHub Actions` `JavaScript`
